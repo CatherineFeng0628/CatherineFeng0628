@@ -55,7 +55,7 @@
 
 ## 📂 Selected Projects
 
-### Concentration Risk Audit
+### [Concentration Risk Audit](https://github.com/CatherineFeng0628/concentration-risk-audit)
 Fact-checked a published earnings-share claim against SEC filings, measured index concentration with HHI, and sized a risk-budgeted allocation within a tracking-error budget.
 
 ### Board Risk Report on a Bank's Borrower-Fraud Loss
