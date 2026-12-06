@@ -14,7 +14,11 @@
 - 💼 Risk Management Intern at Quantum Financial Advisors, analyzing funds, private credit and derivatives through stress testing
 - 🎯 Looking for risk management roles across credit risk, ERM, financial crime/AML and market risk
 
+
 ---
+
+<br>
+
 
 ## 🛠️ Skills
 
@@ -44,6 +48,11 @@
 
 **Languages:** Mandarin (native) · English (fluent)
 
+
+---
+
+<br>
+
 ## 📂 Selected Projects
 
 ### Concentration Risk Audit
@@ -53,6 +62,8 @@ Fact-checked a published earnings-share claim against SEC filings, measured inde
 Wrote a board-level report on a credit loss caused by borrower fraud and weak related-party governance: rated inherent and residual risk, assessed controls against COSO principles, traced root causes, and designed corrective action plans and key risk indicators.
 
 ---
+
+<br>
 
 ## 📫 Contact
 
