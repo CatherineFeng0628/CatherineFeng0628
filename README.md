@@ -14,11 +14,9 @@
 - 💼 Risk Management Intern at Quantum Financial Advisors, analyzing funds, private credit and derivatives through stress testing
 - 🎯 Looking for risk management roles across credit risk, ERM, financial crime/AML and market risk
 
-
 ---
 
 <br>
-
 
 ## 🛠️ Skills
 
@@ -48,7 +46,6 @@
 
 **Languages:** Mandarin (native) · English (fluent)
 
-
 ---
 
 <br>
@@ -60,6 +57,17 @@ Fact-checked a published earnings-share claim against SEC filings, measured inde
 
 ### Board Risk Report on a Bank's Borrower-Fraud Loss
 Wrote a board-level report on a credit loss caused by borrower fraud and weak related-party governance: rated inherent and residual risk, assessed controls against COSO principles, traced root causes, and designed corrective action plans and key risk indicators.
+
+---
+
+<br>
+
+## 📄 Publication
+
+**[Through a Keynesian Theory to Analyze the Economic Impact under the Outbreak of COVID-19 in China](https://doi.org/10.54691/bcpbm.v38i.4217)** (2023)
+Xi Feng, Yuxuan Yan, Zhongqing Zuo. *BCP Business & Management*, Volume 38, pp. 2954–2960. Presented at the 2022 International Conference on Economics, Mathematical Finance and Risk Management (EMFRM 2022).
+
+Examined the pandemic's effects on GDP, unemployment and SMEs, evaluated recovery approaches across countries, and applied Keynesian theory to derive fiscal and monetary policy recommendations.
 
 ---
 
